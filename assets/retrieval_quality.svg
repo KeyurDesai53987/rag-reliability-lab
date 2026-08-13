@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="580" viewBox="0 0 1100 580">
+<rect width="100%" height="100%" fill="white"/>
+<text x="110" y="45" font-family="Arial" font-size="28" font-weight="700" fill="#252525">Retrieval quality by method</text>
+<text x="110" y="75" font-family="Arial" font-size="16" fill="#666">36 manually labeled questions grounded in pinned Kubernetes documentation</text>
+<line x1="110" y1="470.0" x2="1010" y2="470.0" stroke="#ddd"/>
+<text x="98" y="475.0" text-anchor="end" font-family="Arial" font-size="13" fill="#555">0.00</text>
+<line x1="110" y1="398.0" x2="1010" y2="398.0" stroke="#ddd"/>
+<text x="98" y="403.0" text-anchor="end" font-family="Arial" font-size="13" fill="#555">0.16</text>
+<line x1="110" y1="326.0" x2="1010" y2="326.0" stroke="#ddd"/>
+<text x="98" y="331.0" text-anchor="end" font-family="Arial" font-size="13" fill="#555">0.32</text>
+<line x1="110" y1="254.0" x2="1010" y2="254.0" stroke="#ddd"/>
+<text x="98" y="259.0" text-anchor="end" font-family="Arial" font-size="13" fill="#555">0.47</text>
+<line x1="110" y1="182.0" x2="1010" y2="182.0" stroke="#ddd"/>
+<text x="98" y="187.0" text-anchor="end" font-family="Arial" font-size="13" fill="#555">0.63</text>
+<line x1="110" y1="110.0" x2="1010" y2="110.0" stroke="#ddd"/>
+<text x="98" y="115.0" text-anchor="end" font-family="Arial" font-size="13" fill="#555">0.79</text>
+<rect x="160.625" y="383.647293413876" width="123.75000000000001" height="86.35270658612399" fill="#8E6BBE"/>
+<text x="222.5" y="373.647293413876" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">0.19</text>
+<text x="222.5" y="500" text-anchor="middle" font-family="Arial" font-size="15">keyword</text>
+<rect x="385.625" y="164.91525423728814" width="123.75000000000001" height="305.08474576271186" fill="#5B2A86"/>
+<text x="447.5" y="154.91525423728814" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">0.67</text>
+<text x="447.5" y="500" text-anchor="middle" font-family="Arial" font-size="15">tfidf</text>
+<rect x="610.625" y="187.08404199167205" width="123.75000000000001" height="282.91595800832795" fill="#FF7F32"/>
+<text x="672.5" y="177.08404199167205" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">0.62</text>
+<text x="672.5" y="500" text-anchor="middle" font-family="Arial" font-size="15">bm25</text>
+<rect x="835.625" y="170.19353703595095" width="123.75000000000001" height="299.80646296404905" fill="#28666E"/>
+<text x="897.5" y="160.19353703595095" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">0.66</text>
+<text x="897.5" y="500" text-anchor="middle" font-family="Arial" font-size="15">rrf</text>
+<text transform="translate(25 290.0) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="15">Mean Reciprocal Rank</text>
+</svg>
